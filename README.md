@@ -67,7 +67,7 @@ Chave de API do Groq
 
 Configuração do ambiente
 1. Clonar o repositório
-git clone [https://github.com/rafaeldjsm/accounting-agent.git](https://github.com/rafaeldjsm/accounting-agent.git)
+git clone [https://github.com/luizdata6/accounting-agent.git](https://github.com/luizdata6/accounting-agent.git)
 cd accounting-agent
 Criar o ambiente virtual
 python -m venv .venv
@@ -170,5 +170,6 @@ Registrar logs e evidências de execução.
 Implementar memória e contexto.
 Adicionar testes automatizados.
 Evoluir para um sistema agêntico com aprovação humana.
+
 Licença
 Este projeto é distribuído sob a licença MIT.
