@@ -5,6 +5,7 @@ Projeto inicial do curso Engenharia de Agentes de IA em Produção (I2A2).
 O objetivo é construir, de forma incremental, um assistente contábil inteligente capaz de receber documentos fiscais, interpretar operações, propor classificações contábeis, validar decisões e registrar evidências para auditoria.
 
 Nesta primeira etapa, o projeto realiza a primeira chamada a um LLM por meio do Groq e documenta experimentos sobre os limites de um modelo de linguagem.
+
 Objetivo do projeto
 O AccountingAgent será desenvolvido ao longo do curso para apoiar tarefas contábeis, como:
 
