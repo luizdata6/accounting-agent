@@ -18,6 +18,8 @@ Validar as próprias decisões.
 Solicitar aprovação humana quando necessário.
 Registrar o processo para auditoria.
 Nesta fase inicial, o projeto ainda não executa todas essas etapas. O foco é estabelecer a base técnica do projeto: ambiente Python, estrutura de pastas, configuração segura, integração com LLM e experimentos controlados.
+
+
 Estrutura do projeto
 accounting-agent/
 ├── .env                    # Variáveis locais e segredos (não versionado)
@@ -39,7 +41,10 @@ accounting-agent/
 │   └── 01_primeira_chamada_llm.ipynb
 ├── tests/
 └── docs/
-    └── experimentos.md     # Registro dos experimentos da Aula 1
+    └── experimentos.md     
+    # Registro dos experimentos da Aula 1
+
+    
     Tecnologias utilizadas
 Python 3.10 ou superior
 Ambiente virtual venv
@@ -48,9 +53,9 @@ LangChain
 LangChain-Groq
 Groq API
 Git e GitHub
+
 Modelo utilizado
 O projeto utiliza o modelo:
-
 qwen/qwen3.8-27b
 O modelo é acessado por meio da API do Groq. O identificador do modelo é configurado no arquivo .env, sem estar exposto no código-fonte.
 Pré-requisitos
@@ -59,6 +64,7 @@ Git
 Conta no GitHub
 Conta no Groq
 Chave de API do Groq
+
 Configuração do ambiente
 1. Clonar o repositório
 git clone [https://github.com/rafaeldjsm/accounting-agent.git](https://github.com/rafaeldjsm/accounting-agent.git)
